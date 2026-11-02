@@ -35,6 +35,9 @@ Over the past ten years, gas prices in Washington State have gone up and down, w
 
 - Source: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_SWA_DPG
 - Description: WA state gas prices data. This dataset has information about monthly gas prices in Washington State. We will compare them with electric vehicle registrations. The raw file has 283 rows and 5 columns, which we filtered down to the 120 months from 2016 to 2025.
+
+- Source: https://fred.stlouisfed.org/series/CPIAUCSL
+- Consumer Price Index (CPIAUCSL). This dataset from FRED has monthly U.S. Consumer Price Index values starting in 1947 (957 rows). We filtered it to the same 120 months from 2016 to 2025 so we could adjust gas prices for inflation.
 ---
 
 ## Analysis
