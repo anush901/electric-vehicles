@@ -69,6 +69,12 @@ We estimated five regression models (M0 to M4) sequentially using 114 monthly ob
 
 We used BIC to compare models with various lag structures of real gas price up to 6 months to investigate the possible delayed response of EV sales to gas prices. We ran another 9 checks, using HAC standard errors, for baseline real gas prices, nominal gas prices, BEVs, PHEVs, a 1-month lag of real gas prices, a 3-month average of real gas prices, excluding observations between March 2020 and December 2021, ending the sample before July 2025, and beginning the sample in January 2018. Finally we did a prediction exercise using the 36 months from January 2023 to December 2025, using three methods to forecast one month ahead: a seasonal-naive method (value of the same month of previous year), a method with a trend and month dummy, and a method adding gas price of the previous month. RMSE, MAE, and MAPE were used to measure forecast error on the full 36 months, as well as excluding the final 3 months of 2025.
 
+### How to Rerun the Analysis
+
+1. Download the three raw datasets from the links in the **Data** section above and save them to a local folder on your computer.
+2. Open `code/electric_vehicles.ipynb` in Jupyter Notebook.
+3. In the data-loading cell (and the save-cleaned-data cell if needed), update the file paths to match the local folder where you saved the three CSV files.
+4. Run all cells in order from top to bottom.
 ---
 
 ## Results
