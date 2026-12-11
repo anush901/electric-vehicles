@@ -23,6 +23,8 @@ Over the past ten years, gas prices in Washington State have gone up and down, w
 │   └── electric-vehicles.ipynb
 ├── report/
 │   └── report.pdf
+├── slides/
+│   └── Do Higher Gas Prices Influence EV Purchases in Washington State.pdf
 └── README.md
 ```
 
