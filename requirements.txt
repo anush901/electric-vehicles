@@ -13,7 +13,6 @@ statsmodels
 
 
 # Jupyter & Development
-jupyter
 notebook
 ipython
 
