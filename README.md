@@ -18,7 +18,8 @@ Over the past ten years, gas prices in Washington State have gone up and down, w
 ```
 ├── data/
 │   ├── electric_Vehicle_Title_and_Registration_Activity_20261026.csv
-│   └── gasoline_prices.csv
+│   ├── gasoline_prices.csv
+│   └── CPIAUCSL.csv
 ├── code/
 │   └── electric-vehicles.ipynb
 ├── report/
