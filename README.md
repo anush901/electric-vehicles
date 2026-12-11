@@ -66,8 +66,8 @@ We estimated five regression models (M0 to M4) sequentially using 114 monthly ob
 -M2 (Trend and seasonality): Month dummy variables and a quadratic time trend were added to the model.
 -M3 (Event controls): Indicators for relevant policies and events, such as COVID-19, WA HB 2042, and changes in federal EV policy were added.
 -M4 (Event controls and supply proxy): In addition to the variables in M3, a proxy variable for monthly supply of EVs was added. Here we used HAC standard errors and assessed the adjusted R-squared and the Durbin-Watson statistic.
-
 We used BIC to compare models with various lag structures of real gas price up to 6 months to investigate the possible delayed response of EV sales to gas prices. We ran another 9 checks, using HAC standard errors, for baseline real gas prices, nominal gas prices, BEVs, PHEVs, a 1-month lag of real gas prices, a 3-month average of real gas prices, excluding observations between March 2020 and December 2021, ending the sample before July 2025, and beginning the sample in January 2018. Finally we did a prediction exercise using the 36 months from January 2023 to December 2025, using three methods to forecast one month ahead: a seasonal-naive method (value of the same month of previous year), a method with a trend and month dummy, and a method adding gas price of the previous month. RMSE, MAE, and MAPE were used to measure forecast error on the full 36 months, as well as excluding the final 3 months of 2025.
+
 ---
 
 ## Results
