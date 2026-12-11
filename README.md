@@ -44,10 +44,10 @@ This analysis will investigate several questions:
 - Description: Electric Vehicle Title and Registration Activity: This dataset is available on the Washington State Open Data Portal (Washington State Department of Licensing, 2026). The original file consists of 1,926,507 rows and 33 columns with variables such as vehicle type (Battery Electric Vehicle [BEV] or Plug-in Hybrid Electric Vehicle [PHEV]), sale status (new/used), cost of vehicle, available electric range, and 2019 HB 2042 tax incentive eligibility. Since the original file contains information on both new and used vehicles as well as vehicle registration renewals, we extracted original title records for new passenger cars and trucks sold in Washington State between January 1, 2016 and December 31, 2025, and removed duplicates. From 258,681 rows we computed the 120 monthly totals of EV, BEV and PHEV sales.
 
 - Source: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_SWA_DPG
--Description: Washington State Gas Prices: Monthly regular retail gas prices in Washington were collected by the U.S. Energy Information Administration (2026). The original file has 283 rows and 5 columns which we converted into 120 monthly average gas prices for the years 2016 to 2025.
+- Description: Washington State Gas Prices: Monthly regular retail gas prices in Washington were collected by the U.S. Energy Information Administration (2026). The original file has 283 rows and 5 columns which we converted into 120 monthly average gas prices for the years 2016 to 2025.
 
--Source: https://fred.stlouisfed.org/series/CPIAUCSL
--Description: Consumer Price Index (CPIAUCSL): U.S. Consumer Price Index values as published by FRED (U.S. Bureau of Labor Statistics, 2026) with data commencing in 1947 (957 rows) were restricted to the same 120 months to adjust the gas prices.
+- Source: https://fred.stlouisfed.org/series/CPIAUCSL
+- Description: Consumer Price Index (CPIAUCSL): U.S. Consumer Price Index values as published by FRED (U.S. Bureau of Labor Statistics, 2026) with data commencing in 1947 (957 rows) were restricted to the same 120 months to adjust the gas prices.
 
 
 ---
