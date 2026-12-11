@@ -28,7 +28,7 @@ This analysis will investigate several questions:
 │   ├── gasoline_prices.csv
 │   └── CPIAUCSL.csv
 ├── code/
-│   └── electric-vehicles.ipynb
+│   └── electric_vehicles.ipynb
 ├── report/
 │   └── report.pdf
 ├── slides/
